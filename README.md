@@ -6,17 +6,38 @@
 AI/ML engineer who takes ideas from prototype to production.
 I build the product first, then the MLOps that keeps it running. Security is my side quest.
 
-### `user@abu-dhabi:~$ ls ./shipped`
+### `user@abu-dhabi:~$ ls ./clients`
+
+Contract work. The client owns the code, so there are no repo links.
+
+| Client | What I delivered |
+|---|---|
+| **Malem Al Sharq** | Full software and AI infrastructure for a fractional real estate platform |
+| **ADNOC** | Real-time inference for industrial digital twins: 10K+ points per session, under 200 ms |
+| **TAQA** | RAG assistants on Copilot Studio + Azure AI Foundry, gas turbine trip early-warning MVP |
+
+### `user@abu-dhabi:~$ ls ./products`
 
 | Project | What it does |
 |---|---|
-| **Malem Al Sharq** · contract | Full software and AI infrastructure for a fractional real estate platform |
-| **ADNOC** · contract | Real-time inference for industrial digital twins: 10K+ points per session, under 200 ms |
-| **TAQA** · contract | RAG assistants on Copilot Studio + Azure AI Foundry, gas turbine trip early-warning MVP |
 | **EMX Network Twin** | Logistics digital twin: an LLM turns planning questions into scenarios, OR-Tools optimizes, SimPy simulates |
-| **AskMOEI-V2** | AI assistant that answers MOEI service questions in plain language |
-| **Leaffliction** | Crop disease detection from a single leaf photo |
-| **Inception of Things** | GitOps Kubernetes platform: push to Git, Argo CD deploys it (K3s, Vagrant) |
+| [**AskMOEI-V2**](https://github.com/myousaf64/AskMOEI-v2) | AI assistant that answers MOEI service questions in plain language |
+| [**FEDROS OMNI**](https://github.com/myousaf64/fedros-omni) | Reproducible benchmark for agent task success and hallucination rate |
+
+### `user@abu-dhabi:~$ ls ./42-abu-dhabi`
+
+| Business application | Project |
+|---|---|
+| Automated visual defect detection | [Leaffliction-V2](https://github.com/myousaf64/Leaffliction-V2) |
+| Predictive maintenance | [multilayer-perceptron](https://github.com/myousaf64/multilayer-perceptron) |
+| Enterprise deployment infrastructure | [Inception-of-Things](https://github.com/myousaf64/Inception-of-Things) |
+| Automated application deployment | [Cloud-1](https://github.com/myousaf64/42cursus-cloud-1) |
+| Cost and demand forecasting | [ft_linear_regression](https://github.com/myousaf64/ft_linear_regression) |
+| Risk assessment and classification | [dslr](https://github.com/myousaf64/dslr) |
+| Industrial sensor analytics research | [total-perspective-vortex](https://github.com/myousaf64/total-perspective-vortex) |
+| Resource allocation and scheduling experiments | [Learn2Slither](https://github.com/myousaf64/Learn2Slither) |
+
+Full index with every project: [42-mastery](https://github.com/myousaf64/42-mastery).
 
 ### `user@abu-dhabi:~$ ./get-in-touch --open-to full-time,contract`
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-myousaf64-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/myousaf64)
