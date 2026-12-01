@@ -16,14 +16,6 @@ Contract work. The client owns the code, so there are no repo links.
 | **ADNOC** | Real-time inference for industrial digital twins: 10K+ points per session, under 200 ms |
 | **TAQA** | RAG assistants on Copilot Studio + Azure AI Foundry, gas turbine trip early-warning MVP |
 
-### `user@abu-dhabi:~$ ls ./freelance`
-
-| Project | What it is |
-|---|---|
-| **F7 Antiques** | Catalogue and enquiry site for an antiques dealer in Abu Dhabi |
-| **DCL** | Marketing site for a UAE surface-preparation and coating contractor |
-| [**Core Las Vegas Gym**](https://github.com/myousaf64/coreLasVegasGym-website) | Gym marketing website, built as a team |
-
 ### `user@abu-dhabi:~$ ls ./products`
 
 | Project | What it does |
@@ -46,14 +38,6 @@ Contract work. The client owns the code, so there are no repo links.
 | Resource allocation and scheduling experiments | [Learn2Slither](https://github.com/myousaf64/Learn2Slither) |
 
 Full index with every project: [42-mastery](https://github.com/myousaf64/42-mastery).
-
-### `user@abu-dhabi:~$ ls ./security`
-
-| Project | What it is |
-|---|---|
-| [**Darkly-X-Brightly**](https://github.com/myousaf64/Darkly-X-Brightly) | Web application security audit: eleven breaches, each with an exploit and a write-up |
-| [**ctf-C**](https://github.com/myousaf64/ctf-C) | CTF challenges in C, built as a team |
-| [**ctf-dockertoolkit**](https://github.com/myousaf64/ctf-dockertoolkit) | One Docker image with reverse-engineering and CTF tools |
 
 ### `user@abu-dhabi:~$ ./get-in-touch --open-to full-time,contract`
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-myousaf64-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/myousaf64)
